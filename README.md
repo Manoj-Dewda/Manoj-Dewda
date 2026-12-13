@@ -70,6 +70,7 @@ Together, let’s keep building, learning, and growing! 😄
 ## 🔗 Connect with Me
 
 - 📧 **Email:** [dewdamanoj9@gmail.com](mailto:dewdamanoj9@gmail.com)
+- 💼 **LinkedIn:** [linkedin.com/in/manojdewda](https://www.linkedin.com/in/manojdewda/)
 
 ---
 
