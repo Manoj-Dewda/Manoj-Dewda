@@ -50,7 +50,7 @@ Together, let’s keep building, learning, and growing! 😄
 
 ## 🔗 Connect with Me
 
-- 📧 **Email:** [dewdamanoj9@gmail.com](mailto:dewdqmanoj9@gmail.com)
+- 📧 **Email:** [dewdamanoj9@gmail.com](mailto:dewdamanoj9@gmail.com)
 
 ---
 
